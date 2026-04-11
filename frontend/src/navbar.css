@@ -1,0 +1,263 @@
+.navbar-wrapper {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(17, 17, 17, 0.08);
+}
+
+.navbar {
+  max-width: 1380px;
+  margin: 0 auto;
+  min-height: 82px;
+  padding: 0 28px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  column-gap: 28px;
+}
+
+/* LEFT */
+.logo-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  justify-self: start;
+}
+
+.logo-img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.brand-lockup {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.02;
+}
+
+.company-name {
+  font-size: 0.96rem;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  color: #111111;
+}
+
+.product-name {
+  font-size: 0.73rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #1c7c54;
+}
+
+/* CENTER */
+.menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 34px;
+  min-width: 0;
+}
+
+.menu a {
+  position: relative;
+  text-decoration: none;
+  color: #3d3d3d;
+  font-size: 0.92rem;
+  font-weight: 700;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.menu a:hover {
+  color: #1c7c54;
+}
+
+/* RIGHT LOGGED IN */
+.profile-box {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  justify-self: end;
+  min-width: 0;
+}
+
+.profile-pic {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid rgba(28, 124, 84, 0.18);
+  flex-shrink: 0;
+}
+
+.profile-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #202020;
+  max-width: 220px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* RIGHT LOGGED OUT */
+.auth-buttons {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  justify-self: end;
+}
+
+.login-btn,
+.signup-btn,
+.logout-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 16px;
+  text-decoration: none;
+  font-size: 0.83rem;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.login-btn {
+  background: #ffffff;
+  color: #111111;
+  border: 1.4px solid #111111;
+}
+
+.login-btn:hover {
+  background: #111111;
+  color: #ffffff;
+}
+
+.signup-btn {
+  background: #1c7c54;
+  color: #ffffff;
+  border: 1.4px solid #1c7c54;
+}
+
+.signup-btn:hover {
+  background: #166341;
+  border-color: #166341;
+}
+
+.logout-btn {
+  background: #1c7c54;
+  color: #ffffff;
+  border: 1.4px solid #1c7c54;
+}
+
+.logout-btn:hover {
+  background: #166341;
+  border-color: #166341;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1150px) {
+  .navbar {
+    grid-template-columns: auto auto;
+    row-gap: 14px;
+    padding: 14px 20px;
+    min-height: auto;
+  }
+
+  .menu {
+    grid-column: 1 / -1;
+    order: 3;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 18px 24px;
+    padding-top: 4px;
+  }
+
+  .profile-box,
+  .auth-buttons {
+    justify-self: end;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 14px 16px;
+    column-gap: 14px;
+  }
+
+  .logo-container {
+    gap: 10px;
+  }
+
+  .logo-img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .company-name {
+    font-size: 0.86rem;
+  }
+
+  .product-name {
+    font-size: 0.66rem;
+  }
+
+  .menu {
+    gap: 14px 18px;
+  }
+
+  .menu a {
+    font-size: 0.88rem;
+  }
+
+  .profile-box {
+    gap: 8px;
+  }
+
+  .profile-name {
+    max-width: 120px;
+    font-size: 0.84rem;
+  }
+
+  .login-btn,
+  .signup-btn,
+  .logout-btn {
+    min-height: 36px;
+    padding: 0 12px;
+    font-size: 0.78rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .navbar {
+    grid-template-columns: 1fr;
+    row-gap: 12px;
+  }
+
+  .logo-container,
+  .profile-box,
+  .auth-buttons,
+  .menu {
+    justify-self: stretch;
+  }
+
+  .profile-box,
+  .auth-buttons {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .menu {
+    justify-content: flex-start;
+  }
+}

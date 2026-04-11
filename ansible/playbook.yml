@@ -1,0 +1,36 @@
+- name: Configure local deployment environment
+  hosts: local
+  become: false
+
+  tasks:
+    - name: Show target host
+      debug:
+        msg: "Running Ansible on localhost"
+
+    - name: Check Node.js version
+      command: node -v
+      register: node_version
+      changed_when: false
+
+    - name: Print Node.js version
+      debug:
+        var: node_version.stdout
+
+    - name: Check npm version
+      command: npm -v
+      register: npm_version
+      changed_when: false
+
+    - name: Print npm version
+      debug:
+        var: npm_version.stdout
+
+    - name: Install backend dependencies
+      command: npm install
+      args:
+        chdir: ../backend/server
+
+    - name: Install frontend dependencies
+      command: npm install
+      args:
+        chdir: ../frontend

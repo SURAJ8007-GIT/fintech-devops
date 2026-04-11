@@ -1,0 +1,61 @@
+.market-ticker-section {
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  border-top: 1px solid rgba(28, 124, 84, 0.08);
+  border-bottom: 1px solid rgba(28, 124, 84, 0.08);
+  padding: 16px 0;
+}
+
+.market-ticker-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: tickerScroll 28s linear infinite;
+}
+
+.market-ticker-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 26px;
+  white-space: nowrap;
+  color: #1f1f1f;
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.ticker-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #1c7c54;
+  box-shadow: 0 0 0 6px rgba(28, 124, 84, 0.08);
+  flex-shrink: 0;
+}
+
+@keyframes tickerScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 768px) {
+  .market-ticker-section {
+    padding: 14px 0;
+  }
+
+  .market-ticker-item {
+    padding: 0 18px;
+    font-size: 0.9rem;
+  }
+
+  .ticker-dot {
+    width: 8px;
+    height: 8px;
+  }
+}

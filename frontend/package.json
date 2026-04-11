@@ -1,0 +1,63 @@
+{
+  "name": "fintech-advisor",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@testing-library/dom": "^10.4.1",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^13.5.0",
+    "assert": "^2.1.0",
+    "axios": "^1.14.0",
+    "buffer": "^6.0.3",
+    "cors": "^2.8.6",
+    "crypto-browserify": "^3.12.1",
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "firebase": "^12.10.0",
+    "firebase-admin": "^13.7.0",
+    "https-browserify": "^1.0.0",
+    "nodemailer": "^8.0.3",
+    "openai": "^6.33.0",
+    "process": "^0.11.10",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.13.1",
+    "react-scripts": "^5.0.1",
+    "recharts": "^3.8.1",
+    "stream-http": "^3.2.0",
+    "twilio": "^5.13.1",
+    "url": "^0.11.4",
+    "web-vitals": "^2.1.4",
+    "yahoo-finance2": "^3.14.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "server": "node server/server.js",
+    "client": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

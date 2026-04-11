@@ -1,0 +1,227 @@
+.how-works-section {
+  position: relative;
+  padding: 110px 20px 90px;
+  background: linear-gradient(180deg, #ffffff 0%, #f7fcf9 100%);
+  overflow: hidden;
+}
+
+.how-works-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.how-works-header {
+  max-width: 760px;
+  margin: 0 auto 70px;
+  text-align: center;
+}
+
+.how-works-tag {
+  display: inline-block;
+  margin-bottom: 18px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: rgba(28, 124, 84, 0.1);
+  color: #1c7c54;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.how-works-header h2 {
+  margin: 0 0 18px;
+  font-size: 3.25rem;
+  line-height: 1.05;
+  font-weight: 800;
+  color: #111;
+  letter-spacing: -1.4px;
+}
+
+.how-works-header h2 span {
+  color: #1c7c54;
+}
+
+.how-works-subtext {
+  margin: 0 auto;
+  max-width: 660px;
+  font-size: 1.04rem;
+  line-height: 1.8;
+  color: #5a5a5a;
+}
+
+.how-works-timeline-wrap {
+  position: relative;
+  padding-top: 30px;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 78px;
+  left: 8%;
+  right: 8%;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    rgba(28, 124, 84, 0.12),
+    rgba(28, 124, 84, 0.75),
+    rgba(28, 124, 84, 0.12)
+  );
+  z-index: 1;
+}
+
+.how-works-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.how-step-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.step-marker-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 26px;
+}
+
+.step-marker {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid rgba(28, 124, 84, 0.18);
+  box-shadow:
+    0 0 0 10px rgba(28, 124, 84, 0.06),
+    0 16px 34px rgba(28, 124, 84, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1c7c54;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.how-step-card:hover .step-marker {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow:
+    0 0 0 12px rgba(28, 124, 84, 0.08),
+    0 20px 40px rgba(28, 124, 84, 0.18);
+}
+
+.step-card-content {
+  width: 100%;
+  min-height: 235px;
+  padding: 28px 24px;
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.86);
+  border: 1px solid rgba(28, 124, 84, 0.12);
+  box-shadow: 0 18px 40px rgba(28, 124, 84, 0.07);
+  backdrop-filter: blur(10px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.how-step-card:hover .step-card-content {
+  transform: translateY(-8px);
+  border-color: rgba(28, 124, 84, 0.22);
+  box-shadow: 0 28px 55px rgba(28, 124, 84, 0.14);
+}
+
+.step-mini-label {
+  margin: 0 0 10px;
+  color: #1c7c54;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.step-card-content h3 {
+  margin: 0 0 14px;
+  color: #111;
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.step-card-content p {
+  margin: 0;
+  color: #595959;
+  line-height: 1.8;
+  font-size: 0.98rem;
+}
+
+@media (max-width: 1024px) {
+  .how-works-header h2 {
+    font-size: 2.7rem;
+  }
+
+  .timeline-line {
+    left: 5%;
+    right: 5%;
+  }
+
+  .how-works-grid {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 860px) {
+  .how-works-section {
+    padding: 90px 16px 70px;
+  }
+
+  .how-works-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .timeline-line {
+    display: none;
+  }
+
+  .step-marker-wrap {
+    justify-content: flex-start;
+    margin-bottom: 18px;
+  }
+
+  .how-step-card {
+    align-items: stretch;
+  }
+
+  .step-card-content {
+    min-height: auto;
+  }
+
+  .how-works-header h2 {
+    font-size: 2.2rem;
+  }
+
+  .how-works-subtext {
+    font-size: 0.98rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .step-marker {
+    width: 62px;
+    height: 62px;
+    font-size: 0.92rem;
+  }
+
+  .step-card-content {
+    padding: 22px 18px;
+    border-radius: 22px;
+  }
+
+  .step-card-content h3 {
+    font-size: 1.25rem;
+  }
+}
